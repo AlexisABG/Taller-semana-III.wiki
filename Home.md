@@ -1,1 +1,1 @@
-Welcome to the Taller-semana-III wiki!
+[Tablero Semana III](![](https://app.powerbi.com/view?r=eyJrIjoiYmEyYzFmMWItZDlmOC00ZDY5LTg1MzUtN2ViNmUwM2MwNzAwIiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9))
